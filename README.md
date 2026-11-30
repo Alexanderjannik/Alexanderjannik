@@ -4,7 +4,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/identity-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/identity-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/identity-desktop-dark.svg">
-  <img alt="The Architect · Alexander Jannik Dahl Jensen · Software Engineering. Building systems, worlds, and tools." src="assets/identity-desktop-light.svg" width="1120">
+  <img alt="The Architect · Alexander Jannik · Software Engineering. Building systems, worlds, and tools." src="assets/identity-desktop-light.svg" width="1120">
 </picture>
 
 ## Project Universe

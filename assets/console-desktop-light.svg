@@ -1,39 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="2258" viewBox="0 0 1120 2258" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="2405" viewBox="0 0 1120 2405" role="img" aria-labelledby="title description">
 <title id="title">The Architect</title><desc id="description">An engineering command centre with a project map, project cards, engineering domains, demonstration activity and a technology map.</desc>
 <defs>
 <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#879bc0" stroke-opacity=".31"/><circle cx="0" cy="0" r="1.1" fill="#879bc0" fill-opacity=".85"/></pattern>
 <linearGradient id="base" x2="1" y2="1"><stop stop-color="#edf2fa"/><stop offset="1" stop-color="#fafbff"/></linearGradient>
 <radialGradient id="cyan-mist"><stop stop-color="#007689" stop-opacity=".24"/><stop offset="1" stop-color="#007689" stop-opacity="0"/></radialGradient>
 <radialGradient id="violet-mist"><stop stop-color="#6646ba" stop-opacity=".27"/><stop offset="1" stop-color="#6646ba" stop-opacity="0"/></radialGradient>
-<clipPath id="frame"><rect x="1" y="1" width="1118" height="2256" rx="14"/></clipPath>
+<clipPath id="frame"><rect x="1" y="1" width="1118" height="2403" rx="14"/></clipPath>
 </defs>
 <g clip-path="url(#frame)">
-<rect width="1120" height="2258" fill="#edf2fa"/>
-<rect width="1120" height="2258" fill="url(#grid)" opacity=".34"/>
+<rect width="1120" height="2405" fill="#edf2fa"/>
+<rect width="1120" height="2405" fill="url(#grid)" opacity=".34"/>
 <rect width="1120" height="76" fill="#fafbff"/>
-<path d="M0 76H1120M0 2219.9357142857143H1120" stroke="#879bc0" fill="none"/>
+<path d="M0 76H1120M0 2366.1857142857143H1120" stroke="#879bc0" fill="none"/>
 <rect x="24" y="15" width="42" height="42" rx="8" fill="#007689" fill-opacity=".09" stroke="#007689" stroke-opacity=".48"/><path transform="translate(45.0 36.0) scale(0.900)" d="M0-15 14 9-14 9Z M0-15V17m-14-8 14 8 14-8M-8-1H8" fill="none" stroke="#007689" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="78.0" y="36.0" fill="#152442" font-family="Segoe UI, Helvetica, sans-serif" font-size="23" font-weight="650" letter-spacing="-.35">The Architect</text>
 <text x="78.0" y="54.0" fill="#4b5e80" font-family="Consolas, Menlo, monospace" font-size="12" font-weight="500" letter-spacing="1.25">ENGINEERING PORTFOLIO</text>
 <circle cx="926" cy="37" r="3" fill="#007689"/><text x="938.0" y="41.0" fill="#007689" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="500" letter-spacing="1.25">06 PROJECT NODES</text>
-<rect x="24" y="100" width="176" height="707.65" rx="10" fill="#fafbff" stroke="#879bc0"/><text x="40.0" y="132.0" fill="#4b5e80" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="500" letter-spacing="1.25">PROFILE INDEX</text>
-<rect x="31" y="147" width="162" height="30" rx="5" fill="#007689" fill-opacity=".1"/><path d="M31 152v20" stroke="#007689" stroke-width="2"/><text x="40.0" y="167.0" fill="#007689" font-family="Consolas, Menlo, monospace" font-size="12" font-weight="500" letter-spacing="1.25">01</text>
-<text x="68.0" y="167.0" fill="#007689" font-family="Segoe UI, Helvetica, sans-serif" font-size="15" font-weight="450" letter-spacing="-.35">Overview</text>
-<text x="40.0" y="207.0" fill="#6646ba" font-family="Consolas, Menlo, monospace" font-size="12" font-weight="500" letter-spacing="1.25">02</text>
-<text x="68.0" y="207.0" fill="#152442" font-family="Segoe UI, Helvetica, sans-serif" font-size="15" font-weight="450" letter-spacing="-.35" textLength="121.0" lengthAdjust="spacingAndGlyphs">Project Universe</text>
-<text x="40.0" y="247.0" fill="#6646ba" font-family="Consolas, Menlo, monospace" font-size="12" font-weight="500" letter-spacing="1.25">03</text>
-<text x="68.0" y="247.0" fill="#152442" font-family="Segoe UI, Helvetica, sans-serif" font-size="15" font-weight="450" letter-spacing="-.35" textLength="121.0" lengthAdjust="spacingAndGlyphs">Project Directory</text>
-<text x="40.0" y="287.0" fill="#6646ba" font-family="Consolas, Menlo, monospace" font-size="12" font-weight="500" letter-spacing="1.25">04</text>
-<text x="68.0" y="287.0" fill="#152442" font-family="Segoe UI, Helvetica, sans-serif" font-size="15" font-weight="450" letter-spacing="-.35" textLength="121.0" lengthAdjust="spacingAndGlyphs">Engineering Domains</text>
-<text x="40.0" y="327.0" fill="#6646ba" font-family="Consolas, Menlo, monospace" font-size="12" font-weight="500" letter-spacing="1.25">05</text>
-<text x="68.0" y="327.0" fill="#152442" font-family="Segoe UI, Helvetica, sans-serif" font-size="15" font-weight="450" letter-spacing="-.35" textLength="121.0" lengthAdjust="spacingAndGlyphs">Development Activity</text>
-<text x="40.0" y="367.0" fill="#6646ba" font-family="Consolas, Menlo, monospace" font-size="12" font-weight="500" letter-spacing="1.25">06</text>
-<text x="68.0" y="367.0" fill="#152442" font-family="Segoe UI, Helvetica, sans-serif" font-size="15" font-weight="450" letter-spacing="-.35" textLength="121.0" lengthAdjust="spacingAndGlyphs">Technology Ecosystem</text>
-<ellipse cx="112.0" cy="602.4" rx="58.0" ry="21.0" transform="rotate(-27.0 112.0 602.4)" fill="none" stroke="#007689" stroke-opacity=".45" stroke-width="1"/>
-<ellipse cx="112.0" cy="602.4" rx="41.0" ry="41.0" transform="rotate(0.0 112.0 602.4)" fill="none" stroke="#6646ba" stroke-opacity=".45" stroke-width="1"/>
-<ellipse cx="112.0" cy="602.4" rx="32.0" ry="32.0" transform="rotate(0.0 112.0 602.4)" fill="none" stroke="#007689" stroke-opacity=".45" stroke-width="1"/>
-<path transform="translate(112.0 602.4) scale(1.300)" d="M0-17 11-7 8 10 0 17-8 10-11-7Z M0-17V17M-11-7 0 2 11-7M-8 10 0 2 8 10" fill="none" stroke="#007689" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<svg id="overview" x="224.0" y="100.0" width="872.0" height="272.5" viewBox="0 0 1120 350">
+<svg id="overview" x="24.0" y="100.0" width="1072.0" height="335.0" viewBox="0 0 1120 350">
 <title id="overview-title">Alexander Jannik</title><desc id="overview-description">Software Engineering · Building systems, worlds, and tools.</desc>
 <defs>
 <pattern id="overview-grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#344162" stroke-opacity=".31"/><circle cx="0" cy="0" r="1.1" fill="#344162" fill-opacity=".85"/></pattern>
@@ -84,9 +67,8 @@
 <text x="46.0" y="235.0" fill="#a6b0cc" font-family="Segoe UI, Helvetica, sans-serif" font-size="19" font-weight="450" letter-spacing="-.35">Building systems, worlds, and tools.</text>
 <path d="M46 306h466" stroke="#344162" stroke-opacity=".8"/><text x="46.0" y="325.0" fill="#a6b0cc" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="500" letter-spacing="1.25">6 PROJECTS MAPPED</text>
 </svg>
-<text x="226.0" y="419.5" fill="#007689" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="500" letter-spacing="1.25">02</text>
-<text x="264.0" y="421.5" fill="#152442" font-family="Segoe UI, Helvetica, sans-serif" font-size="27" font-weight="650" letter-spacing="-.35">Project Universe</text>
-<path d="M224 430.5h872" stroke="#879bc0" stroke-opacity=".68"/><svg id="project-universe" x="224.0" y="442.5" width="872.0" height="365.1" viewBox="0 0 1120 469">
+<text x="24.0" y="484.0" fill="#152442" font-family="Segoe UI, Helvetica, sans-serif" font-size="27" font-weight="650" letter-spacing="-.35">Project Universe</text>
+<path d="M24 493h1072" stroke="#879bc0" stroke-opacity=".68"/><path d="M24 493h26" stroke="#007689" stroke-opacity=".72"/><svg id="project-universe" x="24.0" y="505.0" width="1072.0" height="448.9" viewBox="0 0 1120 469">
 <title id="project-universe-title">Project Universe</title><desc id="project-universe-description">A seeded star map linking the configured projects.</desc>
 <defs>
 <pattern id="project-universe-grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#344162" stroke-opacity=".31"/><circle cx="0" cy="0" r="1.1" fill="#344162" fill-opacity=".85"/></pattern>
@@ -247,9 +229,8 @@
 <path d="M854.9 400.4h23" stroke="#b3f9ce" stroke-width="1.4"/><text x="885.9" y="405.4" fill="#b3f9ce" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="500" letter-spacing="1.25">P / 06</text>
 <text x="854.9" y="430.4" fill="#eef4ff" font-family="Segoe UI, Helvetica, sans-serif" font-size="24" font-weight="650" letter-spacing="-.35">Agent Crystal</text>
 </svg>
-<text x="26.0" y="854.6" fill="#007689" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="500" letter-spacing="1.25">03</text>
-<text x="64.0" y="856.6" fill="#152442" font-family="Segoe UI, Helvetica, sans-serif" font-size="27" font-weight="650" letter-spacing="-.35">Project Directory</text>
-<path d="M24 865.65h1072" stroke="#879bc0" stroke-opacity=".68"/><svg id="project-directory" x="24.0" y="877.6" width="1072.0" height="387.6" viewBox="0 0 1120 405">
+<text x="24.0" y="1002.9" fill="#152442" font-family="Segoe UI, Helvetica, sans-serif" font-size="27" font-weight="650" letter-spacing="-.35">Project Directory</text>
+<path d="M24 1011.9h1072" stroke="#879bc0" stroke-opacity=".68"/><path d="M24 1011.9h26" stroke="#007689" stroke-opacity=".72"/><svg id="project-directory" x="24.0" y="1023.9" width="1072.0" height="387.6" viewBox="0 0 1120 405">
 <title id="project-directory-title">Project Directory</title><desc id="project-directory-description">A card for every project in the constellation.</desc>
 <defs>
 <pattern id="project-directory-grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#879bc0" stroke-opacity=".31"/><circle cx="0" cy="0" r="1.1" fill="#879bc0" fill-opacity=".85"/></pattern>
@@ -318,9 +299,8 @@
 <text x="587.0" y="331.0" fill="#152442" font-family="Segoe UI, Helvetica, sans-serif" font-size="29" font-weight="650" letter-spacing="-.35">Agent Crystal</text>
 <text x="587.0" y="358.0" fill="#4b5e80" font-family="Segoe UI, Helvetica, sans-serif" font-size="18" font-weight="450" letter-spacing="-.35">Experiments in orchestrating AI agents.</text>
 </svg>
-<text x="26.0" y="1312.3" fill="#007689" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="500" letter-spacing="1.25">04</text>
-<text x="64.0" y="1314.3" fill="#152442" font-family="Segoe UI, Helvetica, sans-serif" font-size="27" font-weight="650" letter-spacing="-.35">Engineering Domains</text>
-<path d="M24 1323.2928571428572h1072" stroke="#879bc0" stroke-opacity=".68"/><svg id="engineering-domains" x="24.0" y="1335.3" width="1072.0" height="207.7" viewBox="0 0 1120 217">
+<text x="24.0" y="1460.5" fill="#152442" font-family="Segoe UI, Helvetica, sans-serif" font-size="27" font-weight="650" letter-spacing="-.35">Engineering Domains</text>
+<path d="M24 1469.5428571428572h1072" stroke="#879bc0" stroke-opacity=".68"/><path d="M24 1469.5428571428572h26" stroke="#007689" stroke-opacity=".72"/><svg id="engineering-domains" x="24.0" y="1481.5" width="1072.0" height="207.7" viewBox="0 0 1120 217">
 <title id="engineering-domains-title">Engineering Domains</title><desc id="engineering-domains-description">The engineering disciplines represented by the profile.</desc>
 <defs>
 <pattern id="engineering-domains-grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#879bc0" stroke-opacity=".31"/><circle cx="0" cy="0" r="1.1" fill="#879bc0" fill-opacity=".85"/></pattern>
@@ -347,9 +327,8 @@
 <text x="631.0" y="147.0" fill="#152442" font-family="Segoe UI, Helvetica, sans-serif" font-size="25" font-weight="650" letter-spacing="-.35">AI</text>
 <text x="631.0" y="172.0" fill="#4b5e80" font-family="Segoe UI, Helvetica, sans-serif" font-size="17" font-weight="450" letter-spacing="-.35">Agent tooling and orchestration</text>
 </svg>
-<text x="26.0" y="1590.0" fill="#007689" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="500" letter-spacing="1.25">05</text>
-<text x="64.0" y="1592.0" fill="#152442" font-family="Segoe UI, Helvetica, sans-serif" font-size="27" font-weight="650" letter-spacing="-.35">Development Activity</text>
-<path d="M24 1600.9928571428572h1072" stroke="#879bc0" stroke-opacity=".68"/><svg id="development-activity" x="24.0" y="1613.0" width="1072.0" height="307.2" viewBox="0 0 1120 321">
+<text x="24.0" y="1738.2" fill="#152442" font-family="Segoe UI, Helvetica, sans-serif" font-size="27" font-weight="650" letter-spacing="-.35">Development Activity</text>
+<path d="M24 1747.2428571428572h1072" stroke="#879bc0" stroke-opacity=".68"/><path d="M24 1747.2428571428572h26" stroke="#007689" stroke-opacity=".72"/><svg id="development-activity" x="24.0" y="1759.2" width="1072.0" height="307.2" viewBox="0 0 1120 321">
 <title id="development-activity-title">Development Activity</title><desc id="development-activity-description">Seeded demonstration data for a relative weekly activity chart.</desc>
 <defs>
 <pattern id="development-activity-grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#879bc0" stroke-opacity=".31"/><circle cx="0" cy="0" r="1.1" fill="#879bc0" fill-opacity=".85"/></pattern>
@@ -372,9 +351,8 @@
 <text x="88.0" y="291.0" fill="#4b5e80" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="500" letter-spacing="1.25">QUIET</text>
 <rect x="145" y="280" width="15" height="14" rx="2" fill="#879bc0" fill-opacity=".30"/><rect x="165" y="280" width="15" height="14" rx="2" fill="#6646ba" fill-opacity=".31"/><rect x="185" y="280" width="15" height="14" rx="2" fill="#6646ba" fill-opacity=".60"/><rect x="205" y="280" width="15" height="14" rx="2" fill="#087970" fill-opacity=".67"/><rect x="225" y="280" width="15" height="14" rx="2" fill="#007689" fill-opacity=".92"/><text x="251.0" y="291.0" fill="#4b5e80" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="500" letter-spacing="1.25">BUSY</text>
 </svg>
-<text x="26.0" y="1967.2" fill="#007689" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="500" letter-spacing="1.25">06</text>
-<text x="64.0" y="1969.2" fill="#152442" font-family="Segoe UI, Helvetica, sans-serif" font-size="27" font-weight="650" letter-spacing="-.35">Technology Ecosystem</text>
-<path d="M24 1978.2357142857145h1072" stroke="#879bc0" stroke-opacity=".68"/><svg id="technology-ecosystem" x="24.0" y="1990.2" width="1072.0" height="207.7" viewBox="0 0 1120 217">
+<text x="24.0" y="2115.5" fill="#152442" font-family="Segoe UI, Helvetica, sans-serif" font-size="27" font-weight="650" letter-spacing="-.35">Technology Ecosystem</text>
+<path d="M24 2124.4857142857145h1072" stroke="#879bc0" stroke-opacity=".68"/><path d="M24 2124.4857142857145h26" stroke="#007689" stroke-opacity=".72"/><svg id="technology-ecosystem" x="24.0" y="2136.5" width="1072.0" height="207.7" viewBox="0 0 1120 217">
 <title id="technology-ecosystem-title">Technology Ecosystem</title><desc id="technology-ecosystem-description">Languages and tools grouped by purpose.</desc>
 <defs>
 <pattern id="technology-ecosystem-grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#879bc0" stroke-opacity=".31"/><circle cx="0" cy="0" r="1.1" fill="#879bc0" fill-opacity=".85"/></pattern>
@@ -402,5 +380,5 @@
 <rect x="915.0" y="134.0" width="145.5" height="24" rx="4" fill="#087970" fill-opacity=".12" stroke="#087970" stroke-opacity=".23"/><text x="923.0" y="150.0" fill="#152442" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="500" letter-spacing="1.25">Git</text>
 <rect x="753.0" y="163.0" width="145.5" height="24" rx="4" fill="#087970" fill-opacity=".12" stroke="#087970" stroke-opacity=".23"/><text x="761.0" y="179.0" fill="#152442" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="500" letter-spacing="1.25">GitHub Actions</text>
 <path d="M560 24l9 9-9 9-9-9Z" fill="#edf2fa" stroke="#007689"/><circle cx="560" cy="33" r="2.5" fill="#007689"/></svg>
-<text x="24.0" y="2238.9" fill="#4b5e80" font-family="Consolas, Menlo, monospace" font-size="12" font-weight="500" letter-spacing="1.25">GENERATED WITH RUST · STATIC SVG</text>
-</g><rect x=".5" y=".5" width="1119" height="2257" rx="14" fill="none" stroke="#879bc0"/></svg>
+<text x="24.0" y="2385.2" fill="#4b5e80" font-family="Consolas, Menlo, monospace" font-size="12" font-weight="500" letter-spacing="1.25">GENERATED WITH RUST · STATIC SVG</text>
+</g><rect x=".5" y=".5" width="1119" height="2404" rx="14" fill="none" stroke="#879bc0"/></svg>

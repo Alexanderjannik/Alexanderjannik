@@ -6,3 +6,40 @@
   <source media="(prefers-color-scheme: dark)" srcset="assets/console-desktop-dark.svg">
   <img alt="The Architect · Alexander Jannik · Software Engineering. Building systems, worlds, and tools. Project constellation, project cards, engineering domains, demonstration activity and technology map." src="assets/console-desktop-light.svg" width="1120">
 </picture>
+
+<details>
+<summary>Project details and text version</summary>
+
+## Project Directory
+
+<ul>
+  <li><strong>Prism WMS</strong> · Warehouse systems. Inventory and warehouse workflows.</li>
+  <li><strong>Chronicle Framework</strong> · Systems framework. A foundation for event-driven systems.</li>
+  <li><strong>Taleweave</strong> · Narrative tooling. Tools for branching interactive stories.</li>
+  <li><strong>One More Realm</strong> · Game development. An exploration of procedural worlds.</li>
+  <li><strong>Splashing Splats</strong> · Graphics experiment. An exploration of splat-based rendering.</li>
+  <li><strong>Agent Crystal</strong> · AI systems. Experiments in orchestrating AI agents.</li>
+</ul>
+
+## Engineering Domains
+
+<ul>
+  <li><strong>Backend</strong> · APIs, data models and workflows</li>
+  <li><strong>Systems engineering</strong> · Architecture and infrastructure</li>
+  <li><strong>Game development</strong> · Simulation and procedural worlds</li>
+  <li><strong>AI</strong> · Agent tooling and orchestration</li>
+</ul>
+
+## Development Activity
+
+Seeded demonstration data for 24 sample weeks.
+
+## Technology Ecosystem
+
+<ul>
+  <li><strong>Languages</strong> · Rust, C#, TypeScript, Python</li>
+  <li><strong>Platforms</strong> · Unity, .NET, Docker</li>
+  <li><strong>Data &amp; delivery</strong> · PostgreSQL, Git, GitHub Actions</li>
+</ul>
+
+</details>
